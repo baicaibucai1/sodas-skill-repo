@@ -1,0 +1,4 @@
+interface:
+  display_name: "摄影机拍屏"
+  short_description: "用 WebGL 将屏幕录制转换为带侧拍透视、边框、反光与跟焦的摄影镜头"
+  default_prompt: "用 $film-monitor 把这段录屏做成摄影机侧拍显示器的镜头，清楚保留关键文字。"

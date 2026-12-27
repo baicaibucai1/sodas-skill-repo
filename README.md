@@ -6,6 +6,7 @@
 
 | 技能 | 用途 | 文档 |
 | --- | --- | --- |
+| [film-monitor](film-monitor/) | 把录屏渲染成带侧拍透视、玻璃反射和跟焦的显示器镜头。 | [技能说明](film-monitor/SKILL.md) |
 | [flat-block-diagram](flat-block-diagram/) | 生成可编辑的 SVG 分层软件架构图。 | [技能说明](flat-block-diagram/SKILL.md) |
 | [threejs-pixel-3d](threejs-pixel-3d/) | 用 Three.js 渲染像素风三维场景。 | [技能说明](threejs-pixel-3d/SKILL.md) |
 | [ui-style-library](ui-style-library/) | 帮助用户选择、复现和添加界面风格。 | [使用说明](ui-style-library/README.md) · [智能体交接说明](ui-style-library/agent.md) · [技能说明](ui-style-library/SKILL.md) |
